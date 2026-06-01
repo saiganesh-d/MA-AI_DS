@@ -1,0 +1,28 @@
+<svg width="48" height="44" viewBox="0 0 48 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M45.551 38.5303H2.44898C1.09649 38.5303 0 39.6268 0 40.9793C0 42.3317 1.09649 43.4282 2.44898 43.4282H45.551C46.9035 43.4282 48 42.3317 48 40.9793C48 39.6268 46.9035 38.5303 45.551 38.5303Z" fill="url(#paint0_linear_303_5812)"/>
+<path d="M4.97949 34.9388H12.653C13.5096 34.9388 14.204 34.2445 14.204 33.3878V12.1633C14.204 11.3067 13.5096 10.6123 12.653 10.6123H4.97949C4.12283 10.6123 3.42847 11.3067 3.42847 12.1633V33.3878C3.42847 34.2445 4.12283 34.9388 4.97949 34.9388Z" fill="url(#paint1_linear_303_5812)"/>
+<path d="M20.1633 34.9388H27.8368C28.6934 34.9388 29.3878 34.2444 29.3878 33.3878V1.55102C29.3878 0.694367 28.6934 0 27.8368 0H20.1633C19.3067 0 18.6123 0.694367 18.6123 1.55102V33.3878C18.6123 34.2444 19.3067 34.9388 20.1633 34.9388Z" fill="url(#paint2_linear_303_5812)"/>
+<path d="M35.3469 34.9392H43.0204C43.877 34.9392 44.5714 34.2449 44.5714 33.3882V16.2454C44.5714 15.3887 43.877 14.6943 43.0204 14.6943H35.3469C34.4903 14.6943 33.7959 15.3887 33.7959 16.2454V33.3882C33.7959 34.2449 34.4903 34.9392 35.3469 34.9392Z" fill="url(#paint3_linear_303_5812)"/>
+<defs>
+<linearGradient id="paint0_linear_303_5812" x1="24" y1="38.5303" x2="24" y2="43.4282" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0D1B73"/>
+<stop offset="0.5" stop-color="#6A0DAD"/>
+<stop offset="1" stop-color="#00C2CB"/>
+</linearGradient>
+<linearGradient id="paint1_linear_303_5812" x1="8.81622" y1="10.6123" x2="8.81622" y2="34.9388" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0D1B73"/>
+<stop offset="0.5" stop-color="#6A0DAD"/>
+<stop offset="1" stop-color="#00C2CB"/>
+</linearGradient>
+<linearGradient id="paint2_linear_303_5812" x1="24.0001" y1="0" x2="24.0001" y2="34.9388" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0D1B73"/>
+<stop offset="0.5" stop-color="#6A0DAD"/>
+<stop offset="1" stop-color="#00C2CB"/>
+</linearGradient>
+<linearGradient id="paint3_linear_303_5812" x1="39.1837" y1="14.6943" x2="39.1837" y2="34.9392" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0D1B73"/>
+<stop offset="0.5" stop-color="#6A0DAD"/>
+<stop offset="1" stop-color="#00C2CB"/>
+</linearGradient>
+</defs>
+</svg>
